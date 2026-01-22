@@ -1,5 +1,5 @@
 # C# — Notes de rafraîchissement
-
+ 
 Ce dépôt est mon espace personnel pour raviver mes connaissances en C# en vue d’un futur test technique. J’y rassemble des rappels sur la syntaxe, l’outillage (compilateur, IDE, tests) et quelques exercices rapides afin de regagner de l’aisance avant l’entretien.
 
 Code et notes sont en cours d’évolution : attendez-vous à des essais, brouillons et exemples courts plutôt qu’à un projet abouti.
