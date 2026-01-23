@@ -1,0 +1,6 @@
+@api_crud_HostAddress = http://localhost:5186
+
+GET {{api_crud_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
