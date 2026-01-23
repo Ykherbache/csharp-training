@@ -1,10 +1,10 @@
-using Microsoft.EntityFrameworkCore;
-
 using ApiCrud.Data;
 using ApiCrud.Services;
 
-var builder = WebApplication.CreateBuilder(args);
+using Microsoft.EntityFrameworkCore;
 
+
+var builder = WebApplication.CreateBuilder(args);
 
 // ===== 1. AJOUTER LES SERVICES =====
 // DbContext avec SQL Server
